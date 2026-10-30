@@ -812,6 +812,21 @@
 	</p>
 </Warning>
 
+<p>
+	The two invariants meet in a question that is still open. A group can be described by generators and relations, as the lassos and
+	crossings of <Ref to="topology/homotopy" /> described the trefoil’s group, a description called a <dfn>presentation</dfn>. Some
+	presentations describe the trivial group in disguise, and recognising them is the problem.
+</p>
+
+<Conjecture k="andrews-curtis">
+	<p>
+		Every presentation gives a space built from one point, one loop for each generator and one disk for each relation, whose
+		fundamental group is the group presented. When there are as many relations as generators and the group is trivial, that space
+		has the homology of a point, and in fact it can be shrunk to a point. The conjecture asks whether the shrinking can always be done
+		in a particularly simple, controlled way, one step at a time.
+	</p>
+</Conjecture>
+
 <!-- ───────────────────────────────────────────────────────────────────── -->
 <h2 id="exercises">Exercises</h2>
 

@@ -138,7 +138,7 @@ export const problems: Problem[] = [
 		status: 'open',
 		known: 'Most experts suspect it is false, but no counterexample is known. The best-known candidates are the presentations \\(\\langle x, y\\mid xyx = yxy,\\ x^n = y^{n+1}\\rangle\\) of Akbulut and Kirby (1985). In 2024 a team led by Sergei Gukov used computer search, including reinforcement learning, to dispose of many candidates, and showed that the case \\(n = 3\\) can be reduced if extra generators are allowed; without them it is still open. Some presentations that do reduce need astronomically many moves, so blind search alone cannot settle the question.',
 		wayIn: 'Make \\(\\langle x, y\\mid xyx = yxy,\\ x^n = y^{n+1}\\rangle\\) commutative: the first relation forces \\(x = y\\), and then the second forces \\(x = 1\\). So the group is trivial even after forgetting the order, and homology sees no obstruction at all. Then reduce the small example \\(\\langle x, y\\mid xy^2, y\\rangle\\) to \\(\\langle x, y\\mid x, y\\rangle\\) with the three moves.',
-		chapter: 'topology/homotopy',
+		chapter: 'homology/invariance',
 		cite: ['andrews-curtis1965', 'akbulut-kirby1985', 'shehper2024']
 	},
 	{
