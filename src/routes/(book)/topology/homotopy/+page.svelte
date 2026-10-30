@@ -28,6 +28,7 @@
 	import WindingNumber from '$lib/figures/topology/homotopy/WindingNumber.svelte';
 	import LoopWords from '$lib/figures/topology/homotopy/LoopWords.svelte';
 	import KnotLassos from '$lib/figures/topology/homotopy/KnotLassos.svelte';
+	import SquareSwap from '$lib/figures/topology/homotopy/SquareSwap.svelte';
 
 	const reading = [
 		{
@@ -780,11 +781,43 @@
 		The torus is a product of two circles, \(T^2 = S^1 \times S^1\), and a loop in a product is the same thing as a pair of loops, one in each factor.
 		So a loop on the torus has two winding numbers — how many times it goes round the hole (the teal direction) and how many times round
 		the tube (the gold direction) — and \(\pi_1(T^2) \cong \Z \times \Z = \Z^2\) <Cite k="hatcher2002" loc="Prop. 1.12" />. In particular, the order of trips does not matter on the
-		torus: if \(a\) goes round the tube and \(b\) round the hole, then \(ab \simeq ba\). You can see why in the gluing square: the loop
-		\(aba^{-1}b^{-1}\) runs round the boundary of the square, and the whole square is there to shrink it across. Remember this; in a
-		moment the square will be punctured.
+		torus: if \(a\) goes round the tube and \(b\) round the hole, then \(ab \simeq ba\).
+	</p>
+	<p>
+		Here \(\simeq\) is the relation the fundamental group is built on: homotopy of paths relative to the endpoints, so every frame of the
+		film is a loop that starts and ends at the basepoint \(x_0\). That requirement is what gives the statement its content. If the basepoint
+		were allowed to move, \(ab\) would turn into \(ba\) in <em>any</em> space, the figure eight included: start the same round trip a little
+		later each time, so that the starting point slides along \(a\), and once it has slid all the way along \(a\) the trip reads \(ba\).
+	</p>
+	<p>
+		The gluing square of <Ref to="topology/gluing" /> shows why the torus allows more. Its bottom and top edges are glued to make the loop
+		\(a\), its left and right edges are glued to make \(b\), and all four corners become a single point, the basepoint \(x_0\). There are
+		two routes across the square from the bottom-left corner to the top-right one: along the bottom and then up the right side, which is
+		\(ab\), or up the left side and then along the top, which is \(ba\). Both start and end at corners, so on the torus both are loops at
+		\(x_0\). Inside the square one route slides onto the other with its two ends held still. (The square is convex, so the straight-line
+		film will do; the figure below plays another film, which is easier to follow on the torus.) Gluing carries every frame onto the torus,
+		and the ends stay at \(x_0\). So \(ab \simeq ba\).
 	</p>
 </Example>
+
+<Figure num="2.3.7" title="Swapping the order of a and b" hint="Choose a film · drag the stage or run the film · puncture the square · drag the torus to rotate">
+	<SquareSwap />
+	{#snippet caption()}
+		Left, the gluing square; right, the torus it makes. In “Swap the order” the frame at stage \(t\) climbs \(b\) to height \(t\),
+		crosses the square, and climbs the rest of \(b\). On the torus, a copy of \(a\) is carried once round \(b\), from the start of the
+		trip (\(ab\)) to its end (\(ba\)). The white ends of the loop sit at corners the whole time, so \(x_0\) never moves. “Shrink the
+		commutator” starts from \(aba^{-1}b^{-1}\), the boundary of the square, and shrinks it into the corner \(x_0\). Puncture the square
+		and both films get stuck at its rim. The next section shows that every film gets stuck there.
+	{/snippet}
+</Figure>
+
+<p>
+	The second film says the same thing in another way. Run route \(ab\) and then route \(ba\) backwards: the result is
+	\(a\,b\,a^{-1}\,b^{-1}\), once round the whole boundary of the square, and the square is there to shrink it across. A commutator that
+	shrinks is the same thing as two loops that commute: multiply \(aba^{-1}b^{-1} \simeq c\) on the right by \(ba\) to get \(ab \simeq
+	ba\), and multiply \(ab \simeq ba\) on the right by \(a^{-1}b^{-1}\) to get back. Since \(a\) and \(b\) generate \(\pi_1(T^2)\), any
+	two loops on the torus commute, as \(\Z^2\) says they must. Remember the square; in a moment it will be punctured.
+</p>
 
 <h2 id="figure-eight">When order matters: the figure eight</h2>
 
@@ -815,7 +848,7 @@
 	own loops from the four letters and watch three pictures at once.
 </p>
 
-<Figure num="2.3.7" title="Loops on the figure eight" hint="Build a word from the letter keys · tap a letter to remove it · pull it tight">
+<Figure num="2.3.8" title="Loops on the figure eight" hint="Build a word from the letter keys · tap a letter to remove it · pull it tight">
 	<LoopWords />
 	{#snippet caption()}
 		First the loop, one petal per letter, numbered in order (dashed petals cancel). Then the same trip as a walk on an infinite tree,
@@ -870,7 +903,7 @@
 	a fact we take on trust.
 </p>
 
-<Figure num="2.3.8" title="Lassos around a trefoil" hint="Choose a crossing to see its relation · then send the lassos to the triangle and tap a lasso to change its flip">
+<Figure num="2.3.9" title="Lassos around a trefoil" hint="Choose a crossing to see its relation · then send the lassos to the triangle and tap a lasso to change its flip">
 	<KnotLassos />
 	{#snippet caption()}
 		Three arcs, three lassos, and one relation at each crossing. In the second view each lasso is sent to one of the three flips

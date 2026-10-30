@@ -309,7 +309,7 @@
 </p>
 \[ r_a\,r_b\,r_a^{-1} = r_{2a-b}. \]
 <p>
-	Now send each lasso \(x_a\) to the reflection \(r_{\mathrm{colour}(a)}\). The relation at a crossing becomes \(r_c = r_{2a-b}\), which says \(c = 2a - b\): precisely the colouring rule. So a \(p\)-colouring is the same thing as a homomorphism from the knot group to the symmetries of the \(p\)-gon that sends every meridian to a reflection. For \(p = 3\) this is the lasso test of Figure 2.3.8, now with numbers. A colouring with more than one colour sends two lassos to two different reflections, which do not commute; so the knot group is not abelian, and the knot is not the unknot, whose group is \(\Z\).
+	Now send each lasso \(x_a\) to the reflection \(r_{\mathrm{colour}(a)}\). The relation at a crossing becomes \(r_c = r_{2a-b}\), which says \(c = 2a - b\): precisely the colouring rule. So a \(p\)-colouring is the same thing as a homomorphism from the knot group to the symmetries of the \(p\)-gon that sends every meridian to a reflection. For \(p = 3\) this is the lasso test of Figure 2.3.9, now with numbers. A colouring with more than one colour sends two lassos to two different reflections, which do not commute; so the knot group is not abelian, and the knot is not the unknot, whose group is \(\Z\).
 </p>
 
 <p>
