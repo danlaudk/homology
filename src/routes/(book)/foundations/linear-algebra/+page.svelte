@@ -1316,20 +1316,48 @@
 		1, which becomes zero when doubled.
 	</li>
 </ul>
-<p>Torsion is information that division destroys. To keep it, we must work with integer operations only.</p>
+<p>
+	Only the integer answer contains the torsion; both fields lose it. Recall from
+	<Ref to="foundations/abelian-groups" hash="torsion" /> that a torsion element is one of finite order: some positive multiple of it
+	is zero. The class of \(1\) in \(\Z/2\Z\) is one, since \(1 + 1 = 2\) lies in the image. Over \(\Q\) it vanishes: once fractions
+	are allowed, \(1 = 2 \cdot \tfrac12\) lies in the image as well, so every class is zero and nothing is left over. Over \(\Z/2\) the
+	map itself becomes zero, so even the kernel comes out different. Only integer arithmetic gives kernel \(0\) and leftover \(\Z/2\).
+</p>
 
-<p>Which operations are allowed? The integer versions of the row operations, and now the same operations on columns as well:</p>
+<p>
+	The leftover group deserves a name. The <dfn>cokernel</dfn> of \(A\colon \Z^n \to \Z^m\) is the quotient \(\Z^m/\im A\): the
+	codomain with the image collapsed to zero. We would like to compute cokernels the way row reduction computed kernels, by
+	simplifying the matrix one step at a time. But the steps of row reduction are not safe over \(\Z\). Dividing the row of the
+	\(1 \times 1\) matrix \((2)\) by \(2\) gives \((1)\), whose cokernel \(\Z/1\) is zero: the \(\Z/2\) is gone. A step is safe when
+	another integer step undoes it, because then it only changes coordinates, and the kernel and cokernel remain the same groups.
+	Scaling a row by \(2\) can be undone only by scaling by \(\tfrac12\), so it is not allowed. Since \(1\) and \(-1\) are the only
+	integers whose reciprocals are integers, these operations remain, now on columns as well as rows:
+</p>
 <ol>
 	<li>swap two rows, or two columns;</li>
-	<li>multiply a row, or a column, by \(-1\) (the only integers with integer reciprocals are \(\pm 1\));</li>
+	<li>multiply a row, or a column, by \(-1\);</li>
 	<li>add an integer multiple of one row to another, or of one column to another.</li>
 </ol>
 <p>
-	Each of these can be undone by an operation of the same kind. Row operations change the basis of the codomain \(\Z^m\), and column
-	operations change the basis of the domain \(\Z^n\). Why allow columns now? Because we are no longer solving one particular equation.
-	We want the <em>structure</em> of the map, its kernel and its cokernel, and we are free to choose convenient bases at both ends. The
-	<dfn>cokernel</dfn> of \(A\colon \Z^n \to \Z^m\) is the quotient \(\Z^m/\im A\): the codomain with the image collapsed, “what is left
-	over”.
+	Row operations change the basis of the codomain \(\Z^m\), and column operations change the basis of the domain \(\Z^n\). You have
+	used both already: in <Ref to="foundations/abelian-groups" /> (Figure 1.4.7) a row operation chose new generators of a group, and
+	a column operation replaced its relations by an equivalent list.
+</p>
+
+<p>
+	Why were column operations forbidden during row reduction? There we were solving equations, and a column operation renames the
+	unknowns. Adding column 1 to column 2 of \(A\) gives the matrix of \(\mathbf x \mapsto A(x_1 + x_2,\ x_2)\), whose kernel is in
+	general a different set of vectors. When we want the actual solutions of \(A\mathbf x = \mathbf b\), in the coordinates we started
+	with, renaming the unknowns spoils the answer. Now the question is different: <em>which group</em> is \(\ker A\), and which is
+	\(\Z^m/\im A\)? A group stays the same group when its elements are written in new coordinates, so we may choose the bases at both
+	ends however we like.
+</p>
+
+<p>
+	That freedom shows what a matrix really records. Over a field, row and column operations bring every matrix to a diagonal of
+	\(1\)s followed by \(0\)s. Once bases may be chosen at both ends, the rank is the only thing that tells one linear map from
+	another. Over \(\Z\) a diagonal entry can be made positive but not made \(1\), and the entries larger than \(1\) that survive are
+	exactly the torsion.
 </p>
 
 <Theorem id="thm-smith" title="Smith normal form">
