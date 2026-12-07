@@ -811,8 +811,9 @@
 </Figure>
 
 <p>
-	The second film says the same thing in another way. Run route \(ab\) and then route \(ba\) backwards: the result is
-	\(a\,b\,a^{-1}\,b^{-1}\), once round the whole boundary of the square, and the square is there to shrink it across. A commutator that
+	The second film says the same thing in another way. Run route \(ab\) and then route \(ba\) backwards: the result is the
+	<dfn>commutator</dfn> \(a\,b\,a^{-1}\,b^{-1}\) of \(a\) and \(b\), once round the whole boundary of the square, and the square is
+	there to shrink it across. A commutator that
 	shrinks is the same thing as two loops that commute: multiply \(aba^{-1}b^{-1} \simeq c\) on the right by \(ba\) to get \(ab \simeq
 	ba\), and multiply \(ab \simeq ba\) on the right by \(a^{-1}b^{-1}\) to get back. Since \(a\) and \(b\) generate \(\pi_1(T^2)\), any
 	two loops on the torus commute, as \(\Z^2\) says they must. Remember the square; in a moment it will be punctured.
@@ -860,7 +861,7 @@
 <p>
 	Try \(ab\) and then \(ba\). As loops, they go round the two circles in opposite orders; as reduced words they are different, so they
 	are <em>not</em> homotopic: \(ab \ne ba\) in \(\pi_1\). The fundamental group of the figure eight is not abelian. Now try the
-	<dfn>commutator</dfn> \(aba^{-1}b^{-1}\). Each circle is traversed once in each direction, so every “net count” is zero, and the grid walk
+	commutator \(aba^{-1}b^{-1}\) again. Each circle is traversed once in each direction, so every “net count” is zero, and the grid walk
 	returns home. Yet the word is already reduced, the tree walk ends four steps away, and the loop cannot be shrunk.
 </p>
 
@@ -960,10 +961,10 @@
 <h2 id="what-homology-keeps">What homology will keep</h2>
 
 <p>
-	Go back once more to the rim of the puncture. It cannot shrink, because no disk in the punctured torus has it as its rim. But it is the
-	rim of something: the rest of the torus, a torus with a hole in it. Homology, the subject of Part III, asks a more generous question
-	of a loop: <em>is it the rim of some surface</em>, a disk or anything else, handles and all? For the commutator the answer is yes, so
-	homology counts \(aba^{-1}b^{-1}\) as zero.
+	Go back once more to the loop round the puncture, \(aba^{-1}b^{-1}\). This loop cannot shrink, so by the proposition no disk in the
+	punctured torus has this loop as its rim. A larger surface does: the punctured torus itself, a torus with a hole, whose rim is exactly
+	this loop. Homology, the subject of Part III, asks a more generous question of a loop: <em>is the loop the rim of some surface</em>, a
+	disk or anything else, handles and all? For the commutator the answer is yes, so homology counts \(aba^{-1}b^{-1}\) as zero.
 </p>
 
 <p>
