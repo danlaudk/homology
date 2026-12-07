@@ -81,7 +81,9 @@ touching chapters or figures. This file only covers what breaks the build.
    (`num="chapter.k"` in document order), the required closing sections (Exercises,
    Summary, Further reading), glossary anchors and see-also keys, that every `<Term>`,
    `<Ref>` and `<Cite>` resolves, and that each conjecture record appears exactly once.
-   When adding content, make these tests pass — don't weaken them.
+   When adding content, make these tests pass — don't weaken them. Glossary keys are
+   unique book-wide (tested, despite the "earlier chapter wins" comment in
+   `glossary/index.ts`): when a concept moves to another chapter, move its entry there.
 8. **Quotes and history must be verified** against primary sources. No invented or
    misattributed epigraphs; if it can't be verified, don't quote it.
 9. **Generated files**: `src/lib/knots/shapes.json`, `shapes-space.json` and
@@ -89,7 +91,12 @@ touching chapters or figures. This file only covers what breaks the build.
 
 ## Conventions
 
-- Tabs for indentation, single quotes, semicolons — match the surrounding code.
+- Tabs for indentation, single quotes, semicolons — match the surrounding code. Edit
+  tab-indented files with the Edit tool, not shell heredocs or sed (tabs get lost and the
+  match fails).
+- three.js: `Curve` subclasses live at module level in a `.ts` helper, with an explicit
+  `constructor() { super(); }`. Declared inside `setup()` or without the constructor, they
+  fail `npm run check` (protected constructor, nested-class warning).
 - Commits describe the reader-visible change, as the log does ("Figure 2.2.8: the
   octagon becomes a two-holed doughnut in one continuous 3D motion"). Don't push or
   rewrite history unless asked.
