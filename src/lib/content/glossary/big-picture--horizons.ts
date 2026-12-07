@@ -92,22 +92,6 @@ export const entries: GlossaryEntry[] = [
 		see: ['eilenberg-maclane-space', 'generalized-cohomology-theory']
 	},
 	{
-		key: 'homotopy-group',
-		term: 'Homotopy group',
-		def: '\\(\\pi_n(X)\\) is the group of homotopy classes of maps from the \\(n\\)-sphere into \\(X\\) that send a chosen point to a chosen point. \\(\\pi_1\\) is the fundamental group; \\(\\pi_n\\) is abelian for \\(n\\ge 2\\). Unlike homology, \\(\\pi_k(S^2)\\) is nonzero for infinitely many \\(k\\).',
-		chapter,
-		anchor: 'homotopy-groups',
-		see: ['fundamental-group', 'hopf-fibration', 'hurewicz-theorem']
-	},
-	{
-		key: 'hopf-fibration',
-		term: 'Hopf fibration',
-		def: 'The map \\(S^3\\to S^2\\), \\((z_1,z_2)\\mapsto z_1/z_2\\), under which the preimage of every point is a circle, any two of them linked once. Found by Heinz Hopf in 1931, it generates \\(\\pi_3(S^2)\\cong\\Z\\).',
-		chapter,
-		anchor: 'hopf-fibration',
-		see: ['hopf-invariant', 'homotopy-group', 'linking-number']
-	},
-	{
 		key: 'hopf-invariant',
 		term: 'Hopf invariant',
 		def: 'For a map \\(S^3\\to S^2\\), the linking number of the preimages of two points. It does not change under homotopy, and it equals 1 for the Hopf map.',

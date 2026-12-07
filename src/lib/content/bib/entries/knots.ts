@@ -12,7 +12,7 @@ const mactutor = (key: string, name: string, slug: string, year: number): Work =
 	kind: 'web'
 });
 
-// Knot theory: Chapter 3.7, and the knots that appear before it (2.1, 2.3).
+// Knot theory: Chapter 3.8, and the knots that appear before it (2.1, 2.3).
 export const works: Work[] = [
 	{
 		key: 'rolfsen1976',

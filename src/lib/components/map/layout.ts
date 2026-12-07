@@ -66,12 +66,14 @@ export function wrap(t: string, max = 16): string[] {
 export const stations: Station[] = [];
 parts.forEach((p, r) => {
 	const n = p.chapters.length;
-	const span = W - 2 * PAD;
+	// a row of nine or more stations takes a little more of the width, so that its labels still fit
+	const pad = n >= 9 ? 130 : PAD;
+	const span = W - 2 * pad;
 	const gap = n <= 1 ? span : n <= 3 ? (0.6 * span) / (n - 1) : span / (n - 1);
 	p.chapters.forEach((c, i) => {
 		const t = n === 1 ? 0.5 : i / (n - 1);
 		const along = r % 2 === 0 ? t : 1 - t;
-		const x = n === 1 ? W / 2 : PAD + span * (n <= 3 ? 0.2 + 0.6 * along : along);
+		const x = n === 1 ? W / 2 : pad + span * (n <= 3 ? 0.2 + 0.6 * along : along);
 		stations.push({
 			id: c.id,
 			num: c.num,

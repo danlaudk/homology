@@ -252,8 +252,18 @@ export const parts: Part[] = [
 				minutes: 45
 			},
 			{
-				id: 'homology/knots',
+				id: 'homology/fibre-bundles',
 				num: '3.7',
+				title: 'Fibre Bundles and K(π,1) Spaces',
+				subtitle: 'Twisted products, lifting, and the homotopy groups of a bundle',
+				blurb:
+					'Fibres, locally trivial bundles and covering spaces; lifting paths and spheres; higher homotopy groups and the long exact sequence of a bundle; spaces whose whole shape is their fundamental group, and what homology sees of them.',
+				prereqs: ['topology/homotopy', 'homology/exact-sequences'],
+				minutes: 70
+			},
+			{
+				id: 'homology/knots',
+				num: '3.8',
 				title: 'Knots and Links',
 				subtitle: 'Tangled circles, and what homology can and cannot see',
 				blurb:
@@ -263,7 +273,7 @@ export const parts: Part[] = [
 			},
 			{
 				id: 'homology/persistence',
-				num: '3.8',
+				num: '3.9',
 				title: 'Persistent Homology',
 				subtitle: 'The shape of data',
 				blurb:

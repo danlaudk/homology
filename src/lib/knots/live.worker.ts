@@ -1,4 +1,4 @@
-// The relaxing knot of Figure 3.7.2, off the page's main thread: it tangles a knot from the table,
+// The relaxing knot of Figure 3.8.2, off the page's main thread: it tangles a knot from the table,
 // lets it relax a step at a time (about one step for each frame drawn, so that it can be watched),
 // lays it flat on request, and when it has settled says which knot it is, from its Jones polynomial.
 import type { V3 } from './diagram';

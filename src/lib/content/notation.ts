@@ -98,6 +98,17 @@ export const notation: NotationGroup[] = [
 		]
 	},
 	{
+		title: 'Bundles and homotopy groups',
+		rows: [
+			{ tex: 'p^{-1}(b)', read: 'the fibre over b', meaning: 'everything in E that the projection p sends to b', chapter: 'homology/fibre-bundles' },
+			{ tex: 'F \\to E \\xrightarrow{p} B', read: 'a bundle with fibre F, total space E, base B', meaning: 'E is locally the product of B and F', chapter: 'homology/fibre-bundles' },
+			{ tex: '\\tilde X,\\ \\tilde\\gamma', read: 'X tilde, gamma tilde', meaning: 'a covering space of X; a lift of the path γ', chapter: 'homology/fibre-bundles' },
+			{ tex: '\\pi_n(X)', read: 'the n-th homotopy group of X', meaning: 'maps of the n-sphere (or the n-cube, boundary to the basepoint) into X, up to homotopy', chapter: 'homology/fibre-bundles' },
+			{ tex: 'K(\\pi, 1)', read: 'K pi one', meaning: 'a space with fundamental group π and no higher homotopy groups', chapter: 'homology/fibre-bundles' },
+			{ tex: 'H_n(\\pi)', read: 'the n-th homology of the group π', meaning: 'the homology of any K(π, 1)', chapter: 'homology/fibre-bundles' }
+		]
+	},
+	{
 		title: 'Knots',
 		rows: [
 			{ tex: '\\overline K', read: 'K bar', meaning: 'the mirror image of the knot K', chapter: 'homology/knots' },
@@ -174,7 +185,6 @@ export const notation: NotationGroup[] = [
 	{
 		title: 'Horizons',
 		rows: [
-			{ tex: '\\pi_n(X)', read: 'the n-th homotopy group of X', meaning: 'maps of the n-sphere into X, up to homotopy', chapter: 'big-picture/horizons' },
 			{ tex: 'K(G, n)', read: 'an Eilenberg–MacLane space', meaning: 'a space whose only homotopy group is G, in degree n', chapter: 'big-picture/horizons' },
 			{ tex: '[X, S^1]', read: 'maps from X to the circle, up to homotopy', meaning: 'the same as H¹(X; ℤ)', chapter: 'big-picture/horizons' },
 			{ tex: '\\Delta = dd^* + d^*d', read: 'the Hodge Laplacian', meaning: 'its kernel, the harmonic forms, picks one form in each class', chapter: 'big-picture/horizons' },

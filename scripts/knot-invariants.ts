@@ -1,4 +1,4 @@
-// The invariants behind the "arms race" figure of §3.7, computed once
+// The invariants behind the "arms race" figure of §3.8, computed once
 // (Khovanov homology of a 10-crossing knot takes seconds) and saved to
 // src/lib/knots/invariants.json; knots.test.ts re-checks the small ones.
 // Run: npx vite-node scripts/knot-invariants.ts

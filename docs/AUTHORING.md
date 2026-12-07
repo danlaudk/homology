@@ -15,7 +15,7 @@ understanding of homology and cohomology.
   a differential form or a category.
 - They are willing to work, but they need **every** idea motivated, explained
   slowly, shown in pictures, and tried out by hand.
-- They will read on a laptop or a phone, often in several sittings.
+- They will read on a laptop, often in several sittings.
 
 **Our promise to the reader:** nothing is used before it is explained; every new
 symbol is read aloud the first time; every abstraction is preceded by at least
@@ -200,8 +200,9 @@ time" version and flag it in your final report.
 - **3.4 Computing Homology** — boundary matrices, rank by row reduction (ℤ/2, ℚ), Smith normal form over ℤ, torsion, Klein bottle H₁ = ℤ ⊕ ℤ/2, ℝP² H₁ = ℤ/2 and H₂ = 0 (∂ of all triangles = 2c), orientability and top homology, coefficients ℤ vs ℤ/2 vs ℚ, the live **homology calculator**, generators.
 - **3.5 Maps, Invariance, and First Triumphs** — simplicial maps, chain maps, induced maps, functoriality, homotopy invariance (chain homotopy idea), singular homology, Hₙ(Sⁿ) ≠ 0, no-retraction, Brouwer fixed point theorem, invariance of dimension, degree, antipodal map, hairy ball theorem, Hurewicz H₁ = π₁^ab (commutator loop), Lefschetz (glimpse), Jordan curve (statement).
 - **3.6 Exact Sequences and Mayer–Vietoris** — exactness, SES of chain complexes → LES (connecting map), relative homology, LES of a pair, excision (intuition), good pairs, Mayer–Vietoris (spheres, torus, Klein bottle), cellular chain complex, degrees, cellular computations (surfaces from words, ℝPⁿ, ℂPⁿ).
-- **3.7 Knots and Links** — knots, links, ambient isotopy (vs homeomorphism and homotopy), mirror images and chirality, connected sum, prime knots, diagrams, crossing number, Reidemeister moves, knot invariants, writhe, Fox colourings and the determinant, knot complements (H₁ = ℤ by Mayer–Vietoris, meridian, longitude, linking number), the knot group (Wirtinger presentation recalled from 2.3; colourings = homomorphisms to dihedral groups), braids and Artin's presentation, closure, Alexander's and Markov's theorems, Seifert surfaces and Seifert's algorithm, χ = 2 − 2g − b, genus and its additivity, the Alexander polynomial (infinite cyclic cover, Seifert matrix), Conway's skein relation, the Kauffman bracket and Jones polynomial, Khovanov homology, which invariants separate which knots. Knots appear earlier as examples in 2.1 (one circle, many knots) and 2.3 (lassos and D₃).
-- **3.8 Persistent Homology** — point clouds, scale, Čech & Vietoris–Rips (radius convention), nerve theorem (statement), filtrations, births/deaths, barcodes, diagrams, elder rule, stability theorem (statement), the reduction algorithm, applications with citations.
+- **3.7 Fibre Bundles and K(π,1) Spaces** — fibres of a map, fibre bundles, local trivializations, product vs twisted (cylinder/Möbius, torus/Klein bottle as circle bundles over S¹), covering spaces (discrete fibre), evenly covered sets, path and homotopy lifting, fibrations (stated), higher homotopy groups πₙ via cubes and why they are abelian for n ≥ 2, the long exact sequence of a bundle and its connecting map, K(π,1) spaces (aspherical) and the contractible-cover criterion (S¹, T², figure eight, Klein bottle; Σ_g, ℝP^∞, knot complements stated), the Hopf bundle S³ → S² with π₂(S²) ≅ π₃(S²) ≅ ℤ, group homology (glimpse), χ(E) = χ(F)χ(B). The projection is written p (π names homotopy groups).
+- **3.8 Knots and Links** — knots, links, ambient isotopy (vs homeomorphism and homotopy), mirror images and chirality, connected sum, prime knots, diagrams, crossing number, Reidemeister moves, knot invariants, writhe, Fox colourings and the determinant, knot complements (H₁ = ℤ by Mayer–Vietoris, meridian, longitude, linking number), the knot group (Wirtinger presentation recalled from 2.3; colourings = homomorphisms to dihedral groups), braids and Artin's presentation, closure, Alexander's and Markov's theorems, Seifert surfaces and Seifert's algorithm, χ = 2 − 2g − b, genus and its additivity, the Alexander polynomial (infinite cyclic cover, Seifert matrix), Conway's skein relation, the Kauffman bracket and Jones polynomial, Khovanov homology, which invariants separate which knots. Knots appear earlier as examples in 2.1 (one circle, many knots) and 2.3 (lassos and D₃).
+- **3.9 Persistent Homology** — point clouds, scale, Čech & Vietoris–Rips (radius convention), nerve theorem (statement), filtrations, births/deaths, barcodes, diagrams, elder rule, stability theorem (statement), the reduction algorithm, applications with citations.
 - **4.1 Cochains** — potentials on vertices, values on edges, δ as discrete gradient/curl, Kirchhoff's voltage law, "which edge labellings are gradients?", closed vs exact, the impossible staircase, Penrose triangle, arbitrage, H⁰ = locally constant functions, H¹ as obstruction, Hodge decomposition preview.
 - **4.2 Cohomology Groups** — Cᵏ = Hom(C_k, G), δ = ∂ᵀ, δδ=0, Zᵏ, Bᵏ, Hᵏ, computations (circle, torus, sphere, ℝP², Klein bottle, with ℤ and ℤ/2), pairing ⟨φ, c⟩, contravariance f*, Universal Coefficient Theorem and the torsion shift.
 - **4.3 Differential Forms** — vector calculus refresher, covectors, 1-forms as stacks of sheets, line integrals, wedge product, k-forms, exterior derivative d (grad/curl/div), d∘d=0, pullback, integration, generalized Stokes.
@@ -280,7 +281,7 @@ controls under a figure: `<Controls>…</Controls>`).
   — gluing diagram with arrows; inside `<Svg>`.
 
 Write your own SVG freely for anything else. Keep strokes ~1.5–3px, use the
-palette, label with `SvgTeX`, and make everything work at 360px wide.
+palette, label with `SvgTeX`.
 
 ### 3D (`three/` and `$lib/three/*`)
 
@@ -398,8 +399,6 @@ radius r = L/2 — convert in the UI.
    \(V − E + F = 8 − 12 + 6 = 2\).
 5. **Step-throughs** for processes (row reduction, gluing, boundary of a
    boundary): use `StepControls`, one change per step, with a label per step.
-6. **Mobile:** must work at 360–400px width; touch targets ≥ 32px; no hover-only
-   information.
 7. **Accessibility:** `label` on Scene3D and Svg; keyboard focus for clickable
    SVG items when practical; never encode meaning only in colour (also use
    shape, labels or thickness).
@@ -446,16 +445,15 @@ radius r = L/2 — convert in the UI.
    see-also keys exist, that every `<Term t="…">` resolves, and that figures
    are numbered in order.
 3. `npm run build` — passes (TeX errors fail here with file:line).
-4. Screenshots: serve the build and photograph your pages at desktop and phone sizes:
+4. Screenshots: serve the build and photograph your pages at desktop size only:
    ```sh
    (cd build && python3 -m http.server <PORT> >/dev/null 2>&1 &)
    SHOT=/tmp/claude-0/-home-user-homology/8d8977ca-b54f-5fd0-91c6-dd0b17902683/scratchpad/shot.mjs
    FULL=1 WAIT=2500 node $SHOT http://localhost:<PORT> ./screenshots /topology/spaces/
    SCROLL=2400 WAIT=3000 node $SHOT http://localhost:<PORT> ./screenshots /topology/spaces/   # a viewport at y=2400 (3D figures initialise when scrolled into view)
-   W=390 H=844 FULL=1 SUFFIX=-mobile node $SHOT http://localhost:<PORT> ./screenshots /topology/spaces/
    ```
    Then open the PNGs with the Read tool and **look**. Fix overlaps, cramped
-   labels, illegible colours, empty canvases, broken layouts on mobile.
+   labels, illegible colours, empty canvases, broken layouts.
    (WebGL works in this headless browser via SwiftShader.)
 5. Re-read your chapter as the beginner reader. Is every symbol explained? Is
    there a picture for every big idea? Would you enjoy reading it?

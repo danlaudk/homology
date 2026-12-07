@@ -342,7 +342,7 @@ export const sources: SourceGroup[] = [
 	},
 	{
 		title: 'Knots and links',
-		intro: 'For Chapter 3.7: from colourings and braids to Khovanov homology.',
+		intro: 'For Chapter 3.8: from colourings and braids to Khovanov homology.',
 		items: [
 			{
 				title: 'The Knot Book',
@@ -385,7 +385,7 @@ export const sources: SourceGroup[] = [
 	},
 	{
 		title: 'Persistent homology and data',
-		intro: 'For Chapter 3.8 and beyond.',
+		intro: 'For Chapter 3.9 and beyond.',
 		items: [
 			{
 				title: 'Topology and data',
