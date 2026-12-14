@@ -40,8 +40,8 @@ Standalone explanation pages under `/braids/`, each built around one question:
 - **Is it ℤ? Is it ℤⁿ?** How the braid groups compare with groups you already know.
 
 Every figure is driven by small engines in `src/lib/braids/` (words, Garside normal form, descent, ordering,
-configuration spaces), and those engines have their own tests. The source papers are in `braid/`, and
-Hatcher's Chapter 1 is in `hatcher/`.
+configuration spaces), and those engines have their own tests. The sources they draw on are listed under
+[References](#references); the PDFs are kept locally in `braid/` and `hatcher/` but aren't checked in.
 
 The motivation is in `braid/regime-handover.md`. Can a small transformer learn the language of a braid group,
 the way one has been shown to learn a Coxeter group? And can the rule it learns be read off its attention
@@ -78,6 +78,23 @@ supposed to be checked against primary sources, but stay a little sceptical of t
 
 When I study, I use Claude as a tutor. The notes from those sessions are kept locally in `tutoring/` and aren't
 published.
+
+## References
+
+The sources used for the new material (braid pages and the Fibre Bundles chapter):
+
+- Juan González-Meneses, *Basic results on braid groups*, Annales Mathématiques Blaise Pascal **18**(1) (2011),
+  15–59. [ambp.cedram.org](http://ambp.cedram.org/item?id=AMBP_2011__18_1_15_0). Used throughout, especially
+  the sections on generators and relations, the configuration-space presentation, Garside structure and
+  automorphisms.
+- Joan S. Birman and Tara E. Brendle, *Braids: a survey*, in *Handbook of Knot Theory* (Elsevier, 2005).
+  [arXiv:math/0409205](https://arxiv.org/abs/math/0409205). Especially §1 (introduction and definitions) and §5
+  (the word and conjugacy problems).
+- Elisenda Grigsby, Yiyao Huang, Arushi Katyal, Ryan Lin, Pranav Ramakrishnan and Weiya Wang, *Can small
+  transformers learn the language of Coxeter groups?* [arXiv:2611.10936](https://arxiv.org/abs/2611.10936)
+  (2026). The motivation for the braid pages.
+- Allen Hatcher, *Algebraic Topology* (Cambridge University Press, 2002), Chapter 1: the fundamental group,
+  van Kampen's theorem and covering spaces. [Free online](https://pi.math.cornell.edu/~hatcher/AT/ATpage.html).
 
 ## The base book
 
