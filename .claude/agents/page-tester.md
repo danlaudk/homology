@@ -14,6 +14,15 @@ number and **owner** (a `diagram-…` agent name, or `orchestrator` for the page
 TOC), the run directory, the path of the screenshot helper `shot.mjs`, and whether this is an
 **interim** test (against the dev server) or the **final gate**.
 
+## Budget
+
+Every tool call re-reads your whole conversation, and every screenshot you open stays in it.
+Check with measured values (`browser_evaluate` for bounding boxes, overflow and readout text;
+`browser_snapshot` for structure) and open a screenshot only to judge layout or legibility,
+once per figure per width. Aim for about **150 tool calls** (interim) or **200** (final gate).
+If you are blocked, for example a permission is denied, or close to the limit, stop and
+report what you checked and what you didn't, rather than retrying or working around it.
+
 ## Interim test
 
 For each figure you are asked about:

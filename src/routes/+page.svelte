@@ -268,6 +268,8 @@
 		<a href={href('/cheatsheet/')}>Cheat sheet</a>
 		<span class="sep" aria-hidden="true">·</span>
 		<a href={href('/problems/')}>Open problems</a>
+		<span class="sep" aria-hidden="true">·</span>
+		<a href={href('/braids/garside/')}>Braids: the Garside structure</a>
 	</span>
 	<span class="sep between" aria-hidden="true">·</span>
 	<span class="grp">

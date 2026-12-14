@@ -7,7 +7,7 @@ This document is written for a reader with no background in mechanistic interpre
 3. The recommended regime and the runner-up.
 4. How to work on it: critique, mathematics, implementation.
 
-Every statement is labelled **counted** (a computer counted it), **quoted** (taken from a paper), **derived** (argued on paper) or **guessed**. Nothing has been trained yet. No training code exists. Several hand derivations by the author turned out wrong during this work, so treat every **derived** and **guessed** item as a hypothesis.
+Every statement is labelled **counted** (a computer counted it), **quoted** (taken from a paper), **derived** (argued on paper) or **guessed**. Nothing has been trained yet. No training code exists. Several hand derivations by the auth	or turned out wrong during this work, so treat every **derived** and **guessed** item as a hypothesis.
 
 ---
 

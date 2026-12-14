@@ -37,6 +37,19 @@ or two existing figures in `src/lib/figures/` that resemble yours, and match the
 - Computed claims go in a `.ts` helper with a `*.test.ts` beside it. Use `src/lib/math/`
   where it already does the job.
 
+## Budget
+
+Every tool call re-reads your whole conversation, and every screenshot you open stays in it,
+so long edit–screenshot loops are by far the most expensive thing you can do.
+- Aim to finish in about **120 tool calls**. If you pass **150** without converging, or the
+  same problem survives three attempts, stop and report: what works, what doesn't, what you
+  tried, and your best guess at the cause. The orchestrator will decide. Don't grind on.
+- While iterating, verify with numbers, not pictures: tests on the `.ts` helper, and a copy
+  of `shot.mjs` that prints measured values (bounding boxes, overflow, readout text) instead
+  of opening PNGs. Open screenshots with Read only to check layout, ideally once at desktop
+  and once at phone width per figure near the end, plus once after a fix that changes layout.
+- Batch edits: make all the fixes you know about, then check once.
+
 ## Self-test (required before reporting)
 
 1. `npx vitest run src/lib/figures/<part>/<slug>/` if you added tests, and `npm run check`.
@@ -45,9 +58,10 @@ or two existing figures in `src/lib/figures/` that resemble yours, and match the
    MCP tools, because the testers use that browser:
    `FIG=<num> node <shot.mjs> <url> <shotdir> /<part>/<slug>/` at desktop size, then again
    with `W=390 H=844 SUFFIX=-mobile`. Open the PNGs with Read and **look** at them. Fix
-   overlaps, cramped or clipped labels, illegible colours, empty canvases and phone-width
-   overflow. Treat any console error the script prints as a failure. To check a control,
-   copy `shot.mjs` into the screenshot directory and add the clicks you need.
+   overlaps, cramped or clipped labels, illegible colours, empty canvases, an oversized
+   figure at desktop width, and phone-width overflow. Treat any console error the script
+   prints as a failure. To check a control, copy `shot.mjs` into the screenshot directory
+   and add the clicks you need.
 
 ## Report (keep it short)
 
@@ -61,5 +75,6 @@ or two existing figures in `src/lib/figures/` that resemble yours, and match the
 
 When the orchestrator messages you with failures from a tester, fix them in your own files,
 redo the self-test for the affected figure, and report the same way, saying which failure
-each change addresses. If a failure is really in the prose or in another file, say so rather
+each change addresses. A repair gets about **40 tool calls**; if it needs more, report back
+first. If a failure is really in the prose or in another file, say so rather
 than editing it.

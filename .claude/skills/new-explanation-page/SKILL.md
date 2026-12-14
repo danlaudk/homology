@@ -159,6 +159,15 @@ Give each:
   a diagrammer must run the check itself, it runs it in the **foreground** (timeout 900000),
   never in the background, where it would sit idle waiting for a notification that does not come.
 
+**Token budget.** Nearly all the cost of a run is context re-read on every tool call, so one
+agent stuck in a loop can outspend the whole rest of the run. Tell each diagrammer its budget
+(about 120 tool calls, a hard stop at 150, about 40 per repair) and that it must report back
+rather than grind on. When one reports it is stuck, decide yourself: simplify the spec, take
+the problem over, or accept a limitation. Don't just send it back to try again. Your own
+thread is the most expensive per call, so keep it lean: wait for completion notifications
+instead of polling, don't read agent transcripts, write the prose in large edits rather than
+many small ones, and relay failures in one message per owner.
+
 **Accepting a figure**: after each diagrammer reports, open one screenshot per figure
 yourself, with the Read tool, before accepting it. Check its "Visual acceptance" list against
 the picture. A diagrammer's "verified, no issues" is not verification.

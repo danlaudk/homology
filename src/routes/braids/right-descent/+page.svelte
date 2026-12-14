@@ -57,7 +57,7 @@
 		\[ \sigma_1\sigma_3=\sigma_3\sigma_1,\qquad \sigma_1\sigma_2\sigma_1=\sigma_2\sigma_1\sigma_2,\qquad \sigma_2\sigma_3\sigma_2=\sigma_3\sigma_2\sigma_3, \]
 
 		<p>
-			and no others. (The <a href="/braids/comparing-groups">second page</a> shows it for three strands, where
+			and no others. (The <a href="/braids/configuration-spaces#b3">configuration-spaces page</a> shows it for three strands, where
 			only the middle relation is left.) A <em>positive word</em> uses no inverses. Two positive words are
 			<em>spellings</em> of one braid when a chain of the relations turns one into the other: \(\sigma_1\) and
 			\(\sigma_3\) swapped where they stand side by side, or \(\sigma_1\sigma_2\sigma_1\) replaced by
