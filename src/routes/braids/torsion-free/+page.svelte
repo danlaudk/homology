@@ -38,7 +38,7 @@
 			Page 80 of <em>Braids: A Survey</em> ends with a theorem that every braid group \(B_n\) is torsion-free, and
 			a proof that uses nothing but the existence of an ordering. This page says what "torsion-free" means for a
 			group of loops, what kind of ordering a group can carry, and where each hypothesis enters the proof. The
-			<a href="/braids/comparing-groups">last page</a> is the only background: \(B_2\cong\mathbb{Z}\), and the map
+			<a href="/braids/configuration-spaces#part-2">second half of the configuration-spaces page</a> is the only background: \(B_2\cong\mathbb{Z}\), and the map
 			\(B_n\to\Sigma_n\) that records where the labels end.
 		</p>
 
@@ -72,7 +72,7 @@
 		<p>
 			Read for a group of loops, \(g^k=1\) says: go round the loop \(g\) \(k\) times, and the result can be
 			shrunk to the constant loop, although \(g\) itself cannot be. Among the groups of the
-			<a href="/braids/comparing-groups#scorecard">scorecard</a>, \(\mathbb{Z}\), \(\mathbb{Z}^m\), \(F_r\),
+			<a href="/braids/configuration-spaces#scorecard">scorecard</a>, \(\mathbb{Z}\), \(\mathbb{Z}^m\), \(F_r\),
 			\(\mathbb{Z}\times F_2\) and \(\mathbb{R}\) are torsion-free; \(\mathbb{Z}/m\) and \(\Sigma_n\) are made
 			of finite-order elements.
 		</p>
